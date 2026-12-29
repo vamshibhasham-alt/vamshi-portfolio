@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blazeup case study</title>
+<meta name="description" content="Blazeup case study: expense reporting that fills up as you spend, designed by Vamshi Kiran Bhasham.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/case-study-blazeup.css">
+</head>
+<body>
+<header class="top">
+  <a class="me" href="index.html">Vamshi Kiran Bhasham</a>
+  <nav aria-label="Main"><a href="case-studies.html">Case studies</a><a href="gallery.html">Gallery</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <div class="in">
+    <div><p class="for">Blazeup, a business operations platform</p><h1>Admin work quick enough to stop putting off</h1></div>
+    <p>Most expense reports are pieced together from a pile of receipts the night before they’re due. I designed one that fills up as you spend. Tap a receipt to try it.</p>
+  </div>
+</section>
+<section class="demo" aria-label="Expense report demo">
+  <div class="in">
+    <div class="rcpts" id="rc"><button id="x0" aria-pressed="true">Airport taxi<span>₹640</span></button><button id="x1" aria-pressed="false">Client lunch<span>₹1,250</span></button><button id="x2" aria-pressed="false">Hotel, one night<span>₹4,800</span></button></div>
+    <div class="card rep"><h4>Hyderabad trip</h4><ul id="rl" aria-live="polite"><li>Airport taxi<span>₹640</span></li></ul><div class="tot"><span>Total</span><span id="tt">₹640</span></div></div>
+    <small>A simplified demo of the idea, with sample amounts.</small>
+  </div>
+</section>
+
+<section class="band tin sum">
+  <div class="in">
+    <h2>The short version</h2>
+    <div class="three">
+      <div><h3>Problem</h3><p>Nobody could say who had which laptop, and expenses ran on an outdated outside tool that people avoided.</p></div>
+      <div><h3>What I did</h3><p>I designed two modules from start to finish, Asset Management and Expense Management, and contributed to Payroll.</p></div>
+      <div><h3>Result</h3><p>More than 200 screens handed over for a live product. The effect hasn’t been measured, and I explain why below.</p></div>
+    </div>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>UX Designer, owner of Assets and Expenses</dd></div>
+      <div><dt>Scope</dt><dd>Flows, information architecture, wireframes and final UI</dd></div>
+      <div><dt>When</dt><dd>July 2025 to June 2026</dd></div>
+      <div><dt>Platform</dt><dd>Web, desktop first</dd></div>
+    </dl>
+  </div>
+</section>
+<nav class="jump" aria-label="On this page"><a href="#brief">Brief</a><a href="#discover">Discover</a><a href="#challenges">Challenges</a><a href="#define">Define</a><a href="#ideation">Ideation</a><a href="#design">Design</a><a href="#delivery">Delivery</a><a href="#conclusion">Conclusion</a></nav>
+
+<section class="band" id="brief">
+  <div class="in split">
+    <h2>Brief</h2>
+    <div><p class="lede">Blazeup promises to replace a stack of separate tools with one. Two of its own areas weren’t there yet.</p>
+    <p>The platform brings HR, finance, IT, projects and customer management together for technology companies. Asset tracking barely existed, and expenses still ran on another company’s product. My job was to close both gaps and make the result feel modern.</p>
+    <p>Lollypop also created the Blazeup name and identity, which sets the colours on this page. <a href="https://lollypop.design/projects/blazeup-brand-identity/">See the brand project</a></p></div>
+  </div>
+</section>
+
+<section class="band disc" id="discover">
+  <div class="in">
+    <div class="split"><h2>Discover</h2><div><p class="lede">I talked to employees, gathered feedback across locations, and mapped each module by the people who use it.</p><p>Each module turned out to serve three people who want different things. Designing only for the person who uses it daily leaves the occasional user lost, and the reverse slows down the expert.</p></div></div>
+    <ul class="trio">
+      <li><b>Operator</b><i>Needs speed</i>IT staff and Finance reviewers, who work in it all day.</li>
+      <li><b>Admin</b><i>Needs control</i>Sets the policies, categories and approvals.</li>
+      <li><b>Employee</b><i>Needs simplicity</i>Uses the asset module perhaps twice a year.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band pap" id="challenges">
+  <div class="in">
+    <div class="split"><h2>Challenges</h2><p class="lede">Two different failures had the same cause. Both areas stored records, and neither followed what happens over time.</p></div>
+    <ul class="pairs">
+      <li><b>Assets went missing</b>Nothing recorded who had which laptop or chair, so items weren’t returned when people left.</li>
+      <li><b>Claims disappeared from view</b>Receipts were awkward to upload, and employees couldn’t tell where a claim had got to.</li>
+      <li><b>Finance couldn’t see the whole picture</b>There was no simple way to clear payments or watch company spending as it happened.</li>
+      <li><b>Payroll rules differ by country</b>The easy answer was a separate interface for each one, and then three products to maintain.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="define">
+  <div class="in split">
+    <h2>Define</h2>
+    <div>
+      <p class="lede" style="margin-bottom:28px">A laptop has a life, from purchase to disposal. So does an expense, from payment to refund. I designed for that life, and the screens followed.</p>
+      <ul class="aims">
+        <li><b>Follow the life of the thing, not the record</b>Every stage has a clear next step.</li>
+        <li><b>Make submitting the easy part</b>Most time Finance spends chasing receipts starts with a form someone avoided.</li>
+        <li><b>Always show where things stand</b>Nobody should have to ask about a claim or a request.</li>
+        <li><b>Fit a lot in without clutter</b>These are busy tables that people read all day.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band tin" id="ideation">
+  <div class="in">
+    <div class="split"><h2>Ideation</h2><div><p class="lede">I could have kept trimming steps from the old expense flow. Changing what a report is did far more.</p><p>People spend money over weeks, but the old tool expected them to rebuild it all at the end. So the report became a container that’s already open, and each expense drops in when it happens.</p></div></div>
+    <div class="flip">
+      <div><h3>Before: put together at the end</h3><ul><li>Add expenses in one place</li><li>Attach receipts in another</li><li>Build a report from both</li><li>Submit, often just before the deadline</li></ul></div>
+      <div><h3>After: fills up as you go</h3><ul><li>Add an expense with its receipt</li><li>It lands in the open report</li><li>Submit when you’re ready</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="design">
+  <div class="in">
+    <div class="split"><h2>Design</h2><div><p class="lede">Five decisions, from a laptop’s first day to a payslip in three countries.</p><p style="font-size:15px">The drawings here are simplified to show each idea. They aren’t the final product screens.</p></div></div>
+    <div class="dec">
+      <div><h3>Every asset has a stage and an owner</h3><p>Laptops, accessories and furniture all move along the same path, so the list always shows what’s in use, in repair or free.</p><p>When someone leaves, “what do they still have?” finally has an answer.</p></div>
+      <div class="pr"><div><div class="card"><h4>The life of a laptop</h4><ol class="life"><li><b>Bought</b>Approved and added to the inventory</li><li><b>Assigned</b>Given to a person for a set period</li><li><b>Maintained</b>Repairs planned and recorded</li><li><b>Returned</b>Back to IT when the person leaves</li><li><b>Discarded</b>Only with approval</li></ol></div></div></div>
+    </div>
+    <div class="dec l">
+      <div><h3>Finance can send a claim back, not just reject it</h3><p>Most problems are small: a missing receipt or the wrong category. Rejecting the whole claim made people start again.</p><p>Now the report comes back with everything still in it and one thing to fix, so there’s less chasing by email.</p></div>
+      <div class="pr"><div><div class="card"><h4>Review a report</h4><div class="out"><div><b>Approve</b>All in order, ready to pay</div><div class="hot"><b>Return for changes</b>Keeps the report and says what to fix</div><div><b>Reject</b>Can’t be claimed</div></div></div></div></div>
+    </div>
+    <div class="dec">
+      <div><h3>Scan the receipt, skip the typing</h3><p>Feedback and usability testing showed that adding receipts was awkward. I proposed scanning: take a photo, and the app fills in the details for you to check.</p><p>It suits the open report well, because adding an expense then takes only a moment.</p></div>
+      <div class="pr"><div><div class="card"><h4>The proposal: photo to expense</h4><ol class="life"><li><b>Take a photo</b>While you still have the receipt</li><li><b>Check the details</b>Amount, date and category are filled in</li><li><b>Add it</b>It goes straight into the open report</li></ol></div></div></div>
+    </div>
+    <div class="dec l">
+      <div><h3>Company spending at a glance</h3><p>Finance used to see single claims but never the overall picture. The Spend Analysis dashboard shows what’s submitted, pending, approved and rejected as it happens.</p><p>The top level answers “is anything unusual this month?” The detail sits one step below.</p></div>
+      <div class="pr"><div><div class="card"><h4>This month’s claims</h4><div class="bar" aria-hidden="true"><i style="flex:5;background:var(--k)"></i><i style="flex:3;background:var(--o)"></i><i style="flex:2;background:var(--y)"></i><i style="flex:.7;background:var(--r)"></i></div><ul class="key"><li><i style="background:var(--k)"></i>Approved</li><li><i style="background:var(--o)"></i>Submitted</li><li><i style="background:var(--y)"></i>Pending</li><li><i style="background:var(--r)"></i>Rejected</li></ul></div></div></div>
+    </div>
+    <div class="dec">
+      <div><h3>One payslip layout for three countries</h3><p>The header, deductions and net pay stay in the same place everywhere. Only the lines in the middle change with local rules.</p><p>The layout had to cope with longer labels and extra lines without breaking, so we settled the structure before drawing any screens.</p></div>
+      <div class="pr"><div class="pay"><div class="card"><h4>United States</h4><ul><li>Federal tax</li><li>State tax</li><li>Social Security</li><li>Benefits</li></ul><p>Net pay</p></div><div class="card"><h4>India</h4><ul><li>Provident fund</li><li>State insurance (ESI)</li><li>Professional tax</li><li>Tax deducted (TDS)</li></ul><p>Net pay</p></div><div class="card"><h4>Vietnam</h4><ul><li>Social insurance</li><li>Health insurance</li><li>Unemployment insurance</li><li>Income tax</li></ul><p>Net pay</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pap del" id="delivery">
+  <div class="in split">
+    <h2>Delivery</h2>
+    <div>
+      <p class="lede">Both modules went to engineering with their flows, states and component notes.</p>
+      <div class="fig"><div><b>200+</b>screens designed</div><div><b>2</b>modules owned from start to finish</div><div><b>3</b>countries on one payroll layout</div></div>
+      <p>These numbers show the size of the work, not its effect. I can point to the steps I removed from the expense flow, but I can’t say how much time that saves, because nobody measured it before or after.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="conclusion">
+  <div class="in">
+    <h2>Conclusion</h2>
+    <div class="les">
+      <div><h3>Rethinking beats trimming</h3><p>Turning the report into an open container helped more than any number of removed steps.</p></div>
+      <div><h3>Good admin software goes unnoticed</h3><p>Success is an IT manager assigning twenty laptops without once thinking about the screen.</p></div>
+      <div><h3>Measure before you start</h3><p>One number agreed at the beginning, such as time to file a report, would have shown what changed.</p></div>
+    </div>
+    <div class="next"><h3>What I’d do next</h3><p>Find out whether people really add expenses as they happen or still save them for the last day. If they do, the flow needs a quick way to catch up. Then I’d connect asset returns to the leaving process, so the list appears by itself in someone’s final week.</p>
+      <div class="goes"><a class="go" href="case-study-efftronics.html">Next: the Efftronics story</a><a href="case-studies.html">All case studies</a></div></div>
+  </div>
+</section>
+</main>
+<footer class="band end" id="contact">
+  <div class="in">
+    <h2>Let’s talk</h2>
+    <a class="mail" href="mailto:vamshi.bhasham@gmail.com">vamshi.bhasham@gmail.com</a>
+    <ul><li><a href="https://www.linkedin.com/in/vamshi-kiran-bhasham-349299199">LinkedIn</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="index.html#about">About me</a></li></ul>
+  </div>
+</footer>
+<script src="js/case-study-blazeup.js"></script>
+</body>
+</html>

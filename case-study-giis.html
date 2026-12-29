@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIIS case study</title>
+<meta name="description" content="GIIS case study: one student record for behavioural counselling at Global Indian International School.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/case-study-giis.css">
+</head>
+<body>
+<header class="top">
+  <a class="me" href="index.html">Vamshi Kiran Bhasham</a>
+  <nav aria-label="Main"><a href="case-studies.html">Case studies</a><a href="gallery.html">Gallery</a><a href="index.html#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <div class="in">
+    <div><p class="for">Behavioural counselling, for GIIS schools</p><h1>One student record that shows each person what they need</h1></div>
+    <p>Counsellors at Global Indian International School were caring for students with no shared place to record it. Before, what they knew was spread across four places.</p>
+  </div>
+  <div class="wire">
+    <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1Q50 8 100 1" fill="none" stroke="#f0b8a6" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+    <div class="slips">
+      <div class="slip" style="--r:-2deg"><b>Google Docs</b><div class="ln"><i></i><i></i><i></i><i></i></div><span>Notes, wherever they were convenient to write</span></div>
+      <div class="slip" style="--r:1.6deg"><b>Spreadsheets</b><div class="ce"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Details that never joined up with the notes</span></div>
+      <div class="slip" style="--r:-1.2deg"><b>Emails</b><div class="ln"><i></i><i></i><i></i></div><span>Updates only the people copied in could see</span></div>
+      <div class="slip" style="--r:2.2deg"><b>Corridor chats</b><div class="sp"></div><span>Never written down at all</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band lav sum">
+  <div class="in">
+    <h2>The short version</h2>
+    <div class="three">
+      <div><h3>Problem</h3><p>Four people looked after each student. Each held a piece of the story, and nobody held all of it.</p></div>
+      <div><h3>What I did</h3><p>I turned the school’s new counselling process into one case record with four views, from first concern to final session.</p></div>
+      <div><h3>Result</h3><p>The full set of flows and wireframes went to engineering. Its effect hasn’t been measured, and I explain why below.</p></div>
+    </div>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>UX Designer: flows, information architecture and wireframes</dd></div>
+      <div><dt>Worked with</dt><dd>A product manager and the engineering team</dd></div>
+      <div><dt>When</dt><dd>April to July 2024</dd></div>
+      <div><dt>Platform</dt><dd>Web, desktop first, inside the school’s own platform</dd></div>
+    </dl>
+  </div>
+</section>
+<nav class="jump" aria-label="On this page"><a href="#brief">Brief</a><a href="#discover">Discover</a><a href="#challenges">Challenges</a><a href="#define">Define</a><a href="#ideation">Ideation</a><a href="#design">Design</a><a href="#delivery">Delivery</a><a href="#conclusion">Conclusion</a></nav>
+
+<section class="band" id="brief">
+  <div class="in split">
+    <h2>Brief</h2>
+    <div><p class="lede">The school’s platform already ran attendance, academics, fees and parent messages. Counselling was the gap.</p>
+    <p>Support for students, including those with anxiety, autism or Down syndrome, was treated as part of the regular curriculum. The school had just formalised its counselling process and asked us to build the system for it. It had never been digital, so there was nothing to copy or improve on.</p></div>
+  </div>
+</section>
+
+<section class="band disc" id="discover">
+  <div class="in">
+    <div class="split">
+      <h2>Discover</h2>
+      <div><p class="lede">With no existing product to study, I started from how the school wanted counselling to run.</p><p>We wrote it out as a flow and tested it from each person’s side. It turned out to be a chain, and information had been getting lost at every handoff between one person and the next.</p></div>
+    </div>
+    <ol class="chain">
+      <li><b>Register</b>The admin opens a case</li>
+      <li><b>Assign</b>A counsellor takes it on</li>
+      <li><b>Inform</b>Teacher and parent are told</li>
+      <li><b>Support</b>Counselling sessions run</li>
+      <li><b>Follow</b>Progress is tracked over time</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band pap" id="challenges">
+  <div class="in">
+    <div class="split"><h2>Challenges</h2><p class="lede">Everyone held a fragment. Good care depended on people’s memory, in a place where memory shouldn’t be the thing that fails.</p></div>
+    <ul class="four">
+      <li><b>Class teacher</b>Saw the student every day, but not what the counsellor was doing or how to help in class.</li>
+      <li><b>Counsellor</b>Kept notes in different places, with no thread between sessions and nothing to hand over when away.</li>
+      <li><b>Parent</b>Heard updates in person and now and then, about the thing they cared about most.</li>
+      <li><b>Admin</b>Registered cases, but couldn’t see whether the programme was working.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="define">
+  <div class="in split">
+    <div><h2>Define</h2></div>
+    <div>
+      <p class="lede" style="margin-bottom:28px">Build a record that outlasts the people keeping it, and never make a sensitive moment feel clinical.</p>
+      <ul class="aims">
+        <li><b>Make raising a concern easy</b>If it’s hard to open a case, cases don’t get opened.</li>
+        <li><b>Keep the counsellor’s attention on the student</b>Logging a session should take about two minutes afterwards.</li>
+        <li><b>Show each person only their part</b>Parents see progress. Session notes stay with the counsellor and admin.</li>
+        <li><b>Never let the words label a child</b>Every label and status should read as support.</li>
+      </ul>
+      <p>New requests came up on almost every client call. I kept going back to the five-step chain: if a request didn’t serve one of those steps, it moved to a later phase.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band lav idea" id="ideation">
+  <div class="in">
+    <div class="split"><h2>Ideation</h2><div><p class="lede">The idea that settled it: the system holds one thing, the case. Everything else is a view of it.</p><p>The counsellor decides early how many sessions a case needs. That one number gives a vague concern a beginning, a middle and a sense of progress, so I built the record around it.</p></div></div>
+    <div class="rec">
+      <div><h3>Goes in</h3><ul><li>Admin’s registration</li><li>Counsellor and number of sessions</li><li>Notes from each session</li><li>Teacher’s classroom observations</li></ul></div>
+      <div class="core"><h3>The case</h3><ul><li>One per concern, tied to a student</li><li>Every session in order</li><li>Rules for who sees each part</li><li>A status that matches where things are</li></ul></div>
+      <div><h3>Comes out</h3><ul><li>Counsellor: the full case and tools</li><li>Teacher: how to help in class</li><li>Parent: progress and who to talk to</li><li>Admin: all cases at a glance</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="design">
+  <div class="in">
+    <div class="split"><h2>Design</h2><div><p class="lede">Four decisions shaped the module.</p><p class="note">The drawings here are simplified to show each idea. They aren’t the final product screens.</p></div></div>
+
+    <div class="dec">
+      <div><h3>Opening a case takes the bare minimum</h3><p>The form asks only for what’s needed to open a case and send it to the right person. The counsellor adds the detail later.</p><p>Asking for everything up front would put work on the person raising a concern, and some concerns would never be raised.</p></div>
+      <div class="wf"><div><div class="scr"><h4>Register a case</h4><div class="fld">Student<i></i></div><div class="fld">What’s the concern?<i class="t"></i></div><span class="btn">Register case</span></div></div></div>
+    </div>
+
+    <div class="dec l">
+      <div><h3>A session log you can finish in two minutes</h3><p>Counsellors use this after every session, for every student. A long form gets filled in late, from memory, or not at all.</p><p>So it’s one column with no tabs, and last session’s notes stay in view while you write. I reworked this screen more than any other, and it’s the part I’m proudest of.</p></div>
+      <div class="wf"><div><div class="scr"><h4>Log this session</h4><div class="log"><div class="prev"><b>Last session</b><div class="ln"><i></i><i></i><i></i><i></i><i></i></div></div><div><div class="fld" style="margin-top:0">Observations<i></i></div><div class="fld">Session notes<i class="t"></i></div><div class="fld">Progress<div class="dots"><i class="on"></i><i class="on"></i><i></i><i></i></div></div></div></div></div></div></div>
+    </div>
+
+    <div class="dec">
+      <div><h3>Choosing what not to show</h3><p>The parent view was the hardest. Show too little and parents feel shut out. Show raw session notes and they’re left to interpret them alone.</p><p>I settled on what’s happening, how it’s going and who to talk to.</p></div>
+      <div class="wf"><div><table><thead><tr><th><span class="sr">Information</span></th><th scope="col">Counsellor</th><th scope="col">Teacher</th><th scope="col">Parent</th><th scope="col">Admin</th></tr></thead><tbody id="see"></tbody></table></div></div>
+    </div>
+
+    <div class="dec l">
+      <div><h3>Progress, never a score</h3><p>Progress is shown as movement through a student’s own sessions. There are no ratings and no comparison with other students.</p><p>Once a wellbeing record looks like a report card, adults start treating it like one. Warm colours and supportive wording follow the same rule.</p></div>
+      <div class="wf"><div><div class="scr"><h4>Progress</h4><div class="path"><b class="on">1</b><i class="on"></i><b class="on">2</b><i class="on"></i><b class="on">3</b><i></i><b>4</b><i></i><b>5</b><i></i><b>6</b></div><p style="margin:0">Three of six sessions complete</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band pap del" id="delivery">
+  <div class="in split">
+    <h2>Delivery</h2>
+    <div>
+      <p class="lede">I handed engineering a complete set of flows and wireframes covering every step and every role.</p>
+      <div class="fig"><div><b>4</b>roles, each with its own view</div><div><b>1</b>shared case history</div></div>
+      <p>There are no results to show here, and I’d rather say so. The school had no earlier system to compare with, and we didn’t agree on how to measure success before handing over. The numbers above describe the design, not its effect.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="conclusion">
+  <div class="in">
+    <h2>Conclusion</h2>
+    <div class="les">
+      <div><h3>Holding scope is design work</h3><p>When requests kept changing, a clear process helped more than extra screens did.</p></div>
+      <div><h3>Leaving things out takes an argument</h3><p>Keeping session notes out of the parent view was a judgement about families, not a settings choice.</p></div>
+      <div><h3>I should have pushed for measurement</h3><p>Next time I’ll agree on two or three measures of success before handing over.</p></div>
+    </div>
+    <div class="next"><h3>What I’d do next</h3><p>Spend a week with three or four counsellors and see when the log really gets filled in: straight after a session, at the end of the day, or on Friday. We never got to test it with them. Then I’d work on the admin view, which can’t yet answer the big question: is this programme helping?</p>
+      <div class="goes"><a class="go" href="case-study-tata.html">Next: the Mavic story</a><a href="case-studies.html">All case studies</a></div></div>
+  </div>
+</section>
+</main>
+<footer class="band end" id="contact">
+  <div class="in">
+    <h2>Let’s talk</h2>
+    <a class="mail" href="mailto:vamshi.bhasham@gmail.com">vamshi.bhasham@gmail.com</a>
+    <ul><li><a href="https://www.linkedin.com/in/vamshi-kiran-bhasham-349299199">LinkedIn</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="index.html#about">About me</a></li></ul>
+  </div>
+</footer>
+<script src="js/case-study-giis.js"></script>
+</body>
+</html>
